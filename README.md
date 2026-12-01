@@ -24,7 +24,7 @@ It runs on **Phalcon v5** (the C extension, default) and on **Phalcon v6**
 
 ## Requirements
 
-* PHP 8.2 – 8.5
+* PHP 8.2 – 8.6
 * MySQL 8.0 (provided by the Docker stack)
 * Docker + Docker Compose (recommended), or a local PHP with the Phalcon extension
 
