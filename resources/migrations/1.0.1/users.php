@@ -71,6 +71,7 @@ class UsersMigration_101 extends Migration
                     'created_at',
                     [
                         'type' => Column::TYPE_TIMESTAMP,
+                        'default' => "CURRENT_TIMESTAMP",
                         'notNull' => true,
                         'after' => 'email'
                     ]

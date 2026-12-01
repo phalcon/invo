@@ -18,9 +18,9 @@ return [
         'dbname'   => $_ENV['DB_NAME']     ?? 'invo',
     ],
     'application' => [
-        'migrationsDir'        => 'resources/migrations',
-        'logInDb'              => true,
-        'exportDataFromTables' => [
+        'migrations'              => 'resources/migrations',
+        'log-in-db'               => true,
+        'export-data-from-tables' => [
             'companies',
             'product_types',
             'products',

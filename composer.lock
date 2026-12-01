@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e910b7fff9fd46f7a75389cfbee0af98",
+    "content-hash": "94559c5258a9253489f66b9c7402e1d4",
     "packages": [
         {
             "name": "graham-campbell/result-type",
@@ -316,16 +316,16 @@
         },
         {
             "name": "phalcon/migrations",
-            "version": "dev-master",
+            "version": "v5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/migrations.git",
-                "reference": "47004bea81c6f7a1306b4188765d0365c57b04d0"
+                "reference": "f792a6cdf0c74faaf4fa826aed1461f729269bc6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/migrations/zipball/47004bea81c6f7a1306b4188765d0365c57b04d0",
-                "reference": "47004bea81c6f7a1306b4188765d0365c57b04d0",
+                "url": "https://api.github.com/repos/phalcon/migrations/zipball/f792a6cdf0c74faaf4fa826aed1461f729269bc6",
+                "reference": "f792a6cdf0c74faaf4fa826aed1461f729269bc6",
                 "shasum": ""
             },
             "require": {
@@ -338,6 +338,7 @@
                 "fakerphp/faker": "^1.24",
                 "friendsofphp/php-cs-fixer": "^3.95",
                 "humbug/box": "^4.7",
+                "infection/infection": "^0.32.6",
                 "pds/composer-script-names": "^1.0",
                 "pds/skeleton": "^1.0",
                 "phpstan/phpstan": "^2.1",
@@ -349,7 +350,6 @@
             "suggest": {
                 "robmorgan/phinx": "Phinx makes it ridiculously easy to manage the database migrations for your PHP app."
             },
-            "default-branch": true,
             "bin": [
                 "bin/phalcon-migrations"
             ],
@@ -397,8 +397,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-18T03:16:39+00:00",
-            "published-time": "2026-11-18T03:16:44+00:00"
+            "time": "2026-12-01T03:18:07+00:00",
+            "published-time": "2026-12-01T03:24:40+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -1927,16 +1927,16 @@
         },
         {
             "name": "phalcon/phalcon",
-            "version": "v6.0.0RC4",
+            "version": "v6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/phalcon.git",
-                "reference": "db9b8ecf4881a35fa18fbd339a66a08040976d09"
+                "reference": "4259b7453680596be503f3a8d8691096da976894"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/phalcon/zipball/db9b8ecf4881a35fa18fbd339a66a08040976d09",
-                "reference": "db9b8ecf4881a35fa18fbd339a66a08040976d09",
+                "url": "https://api.github.com/repos/phalcon/phalcon/zipball/4259b7453680596be503f3a8d8691096da976894",
+                "reference": "4259b7453680596be503f3a8d8691096da976894",
                 "shasum": ""
             },
             "require": {
@@ -1946,7 +1946,9 @@
                 "ext-pdo": "*",
                 "ext-xml": "*",
                 "matthiasmullie/minify": "^1.3",
+                "phalcon/phql": "^1.0",
                 "phalcon/traits": "^4.1",
+                "phalcon/volt": "^1.0",
                 "php": ">=8.1 <9.0"
             },
             "require-dev": {
@@ -1955,12 +1957,10 @@
                 "friendsofphp/php-cs-fixer": "^3.95",
                 "pds/composer-script-names": "^1.0",
                 "pds/skeleton": "^1.0",
-                "phalcon/annotations": "1.0.x-dev",
+                "phalcon/annotations": "^1.0",
                 "phalcon/code-quality": "^1.0",
-                "phalcon/phql": "1.0.x-dev",
                 "phalcon/quill": "^0.5.0",
                 "phalcon/talon": "^1.0.0",
-                "phalcon/volt": "1.0.x-dev",
                 "phpbench/phpbench": "^1.4",
                 "phpstan/phpstan": "^2.2",
                 "phpunit/phpunit": "^10.5",
@@ -1977,17 +1977,22 @@
                 "ext-openssl": "to use Encryption\\Crypt",
                 "ext-pcntl": "to use signal-based graceful shutdown in Queue\\Consumer\\Worker",
                 "ext-redis": "to use Cache\\Adapter\\Redis, Session\\Adapter\\Redis, Storage\\Adapter\\Redis",
-                "ext-yaml": "to use Config\\Adapter\\Yaml"
+                "ext-yaml": "to use Config\\Adapter\\Yaml",
+                "phalcon/annotations": "to read docblock annotations with Annotations\\Adapter\\*, Mvc\\Router\\Annotations, Mvc\\Model\\MetaData\\Strategy\\Annotations"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
                     "Phalcon\\": "src/"
-                }
+                },
+                "exclude-from-classmap": [
+                    "tests/support/assets/",
+                    "tests/_output/"
+                ]
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "MIT"
+                "BSD-3-Clause"
             ],
             "description": "Phalcon Framework",
             "keywords": [
@@ -1996,7 +2001,7 @@
             ],
             "support": {
                 "issues": "https://github.com/phalcon/phalcon/issues",
-                "source": "https://github.com/phalcon/phalcon/tree/v6.0.0RC4"
+                "source": "https://github.com/phalcon/phalcon/tree/v6.0.0"
             },
             "funding": [
                 {
@@ -2008,21 +2013,21 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-10-15T19:24:18+00:00",
-            "published-time": "2026-10-15T19:25:14+00:00"
+            "time": "2026-11-28T03:18:57+00:00",
+            "published-time": "2026-11-28T17:08:34+00:00"
         },
         {
             "name": "phalcon/phql",
-            "version": "1.0.x-dev",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/phql.git",
-                "reference": "64819b083f96538496e046a1dae43085c4064fde"
+                "reference": "1a715724354c2f31e79dbd2e023db81ba40fde6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/phql/zipball/64819b083f96538496e046a1dae43085c4064fde",
-                "reference": "64819b083f96538496e046a1dae43085c4064fde",
+                "url": "https://api.github.com/repos/phalcon/phql/zipball/1a715724354c2f31e79dbd2e023db81ba40fde6a",
+                "reference": "1a715724354c2f31e79dbd2e023db81ba40fde6a",
                 "shasum": ""
             },
             "require": {
@@ -2041,7 +2046,6 @@
             "suggest": {
                 "phalcon/phalcon": "The Phalcon framework this module integrates with"
             },
-            "default-branch": true,
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -2083,8 +2087,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-20T01:07:51+00:00",
-            "published-time": "2026-11-20T01:07:58+00:00"
+            "time": "2026-11-29T03:05:43+00:00",
+            "published-time": "2026-11-29T03:06:31+00:00"
         },
         {
             "name": "phalcon/talon",
@@ -2251,16 +2255,16 @@
         },
         {
             "name": "phalcon/volt",
-            "version": "1.0.x-dev",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/volt.git",
-                "reference": "4e9e4fe1cdb0dd2150b548f265017a002a986422"
+                "reference": "bc51a71da34edb7f8c7b8d6f196d2be56b8f148c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/volt/zipball/4e9e4fe1cdb0dd2150b548f265017a002a986422",
-                "reference": "4e9e4fe1cdb0dd2150b548f265017a002a986422",
+                "url": "https://api.github.com/repos/phalcon/volt/zipball/bc51a71da34edb7f8c7b8d6f196d2be56b8f148c",
+                "reference": "bc51a71da34edb7f8c7b8d6f196d2be56b8f148c",
                 "shasum": ""
             },
             "require": {
@@ -2281,7 +2285,6 @@
             "suggest": {
                 "phalcon/phalcon": "The Phalcon framework this module integrates with"
             },
-            "default-branch": true,
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -2330,8 +2333,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-20T00:39:45+00:00",
-            "published-time": "2026-11-20T00:39:52+00:00"
+            "time": "2026-11-29T03:27:06+00:00",
+            "published-time": "2026-11-29T03:27:36+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -6632,14 +6635,9 @@
         }
     ],
     "aliases": [],
-    "minimum-stability": "dev",
-    "stability-flags": {
-        "phalcon/migrations": 20,
-        "phalcon/phalcon": 10,
-        "phalcon/phql": 20,
-        "phalcon/volt": 20
-    },
-    "prefer-stable": true,
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.2",

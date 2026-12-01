@@ -20,7 +20,7 @@ It showcases CRUD management (companies, products, product types, invoices), for
 ACL-based access control and session authentication.
 
 It runs on **Phalcon v5** (the C extension, default) and on **Phalcon v6**
-(the `phalcon/phalcon` package, currently alpha) from the same source.
+(the `phalcon/phalcon` package) from the same source.
 
 ## Requirements
 
@@ -51,7 +51,7 @@ Log in with the seeded demo account: **`demo`** / **`phalcon`**.
 
 ```bash
 docker compose up -d --build                      # v5 (C extension, default)
-PHALCON_VARIANT=v6 docker compose up -d --build   # v6 (phalcon/phalcon, alpha)
+PHALCON_VARIANT=v6 docker compose up -d --build   # v6 (phalcon/phalcon)
 ```
 
 The two are mutually exclusive: the v5 image installs the C extension, the v6 image
@@ -60,10 +60,11 @@ installs the pure-PHP package instead.
 ### Choosing the PHP version
 
 The image is built for one PHP version at a time, selected with the `PHP_VERSION`
-build arg (default `8.5`; supported `8.2`–`8.5`):
+build arg (default `8.5`; supported `8.2`–`8.5`). `.env.example` sets `PHP_VERSION=8.2`,
+so a `.env` copied from it builds PHP 8.2. A value on the command line overrides `.env`:
 
 ```bash
-docker compose up -d --build                  # PHP 8.5 (default)
+docker compose up -d --build                  # PHP_VERSION of .env, or 8.5
 PHP_VERSION=8.2 docker compose up -d --build  # PHP 8.2
 PHP_VERSION=8.3 docker compose up -d --build  # PHP 8.3
 PHP_VERSION=8.4 docker compose up -d --build  # PHP 8.4
