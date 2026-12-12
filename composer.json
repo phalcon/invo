@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": ">=8.2",
+        "php": ">=8.2 <9.0",
         "ext-openssl": "*",
         "ext-pdo": "*",
         "phalcon/migrations": "^5.0",
@@ -53,6 +53,9 @@
         "sort-packages": true,
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "platform": {
+            "php": "8.2.99"
         }
     },
     "scripts": {
