@@ -29,7 +29,7 @@
         "pds/skeleton": "^1.0",
         "phalcon/phalcon": "^6.0",
         "phalcon/phql": "^1.0",
-        "phalcon/talon": "^1.0.0",
+        "phalcon/talon": "^2.0.0",
         "phalcon/code-quality": "^1.0",
         "phalcon/volt": "^1.0",
         "phpstan/phpstan": "^2.2",
