@@ -2168,16 +2168,16 @@
         },
         {
             "name": "phalcon/traits",
-            "version": "4.2.0",
+            "version": "v4.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/traits.git",
-                "reference": "ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2"
+                "reference": "8ca66947c281332b6169c311833c9c310861c948"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/traits/zipball/ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2",
-                "reference": "ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2",
+                "url": "https://api.github.com/repos/phalcon/traits/zipball/8ca66947c281332b6169c311833c9c310861c948",
+                "reference": "8ca66947c281332b6169c311833c9c310861c948",
                 "shasum": ""
             },
             "require": {
@@ -2190,7 +2190,7 @@
                 "pds/composer-script-names": "^1.0",
                 "pds/skeleton": "^1.0",
                 "phalcon/code-quality": "^1.0",
-                "phalcon/talon": "^1.0.0",
+                "phalcon/talon": "^2.0.0",
                 "phpstan/phpstan": "^2.2",
                 "phpunit/phpunit": "^10.5",
                 "squizlabs/php_codesniffer": "^4.0"
@@ -2246,8 +2246,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-10-30T14:07:19+00:00",
-            "published-time": "2026-10-30T14:10:14+00:00"
+            "time": "2026-12-23T14:58:25+00:00",
+            "published-time": "2026-12-23T14:58:57+00:00"
         },
         {
             "name": "phalcon/volt",
